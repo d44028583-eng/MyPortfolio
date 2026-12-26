@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
 
 const LINKS = {
-  github: "https://github.com/DenisSurelo",   
-  telegram: "https://t.me/cjjcqk",    
-  email: "denisgod2011@gmail.com",    
+  github: "https://github.com/d44028583-eng",   
+  telegram: "",    
+  email: "d44028583@gmail.com",    
 };
 
 
@@ -51,7 +51,7 @@ const TEXTS = {
     contact: "Contact me",
     available: "Available for new projects",
     hi: "Hi, I’m",
-    name: "Denys",
+    name: "Anna",
     role: "Frontend Developer",
     intro: "I build modern, fast and responsive websites and web applications.",
     viewProjects: "View my projects",
@@ -168,7 +168,6 @@ export default function App() {
         <section id="projects" className="block">
           <div className="title-row">
             <h2 className="title"><i />{t.projectsTitle}</h2>
-            {/* 👇 «Усі проєкти» ведёт на твой GitHub */}
             <a className="more" href={LINKS.github} target="_blank" rel="noreferrer">{t.viewAll} <Arrow /></a>
           </div>
           <div className="grid3">
